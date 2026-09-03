@@ -1,4 +1,4 @@
-# Let It Ride
+# Let It Ride - Group 2
 
 > A Confidence-Weighted Algorithmic Strategy Using Momentum and Price Action
 
